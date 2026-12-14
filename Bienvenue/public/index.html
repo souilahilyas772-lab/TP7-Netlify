@@ -83,7 +83,7 @@
       }
 
       resultat.textContent = "Traitement en cours...";
-
+// pour les reponse
       try {
         const reponse = await fetch(
           "/.netlify/functions/bienvenue",
@@ -103,6 +103,7 @@
         }
 
         resultat.textContent = donnees.message;
+        // pour salma
       } catch (erreur) {
         resultat.textContent =
           "Une erreur est survenue : " + erreur.message;
